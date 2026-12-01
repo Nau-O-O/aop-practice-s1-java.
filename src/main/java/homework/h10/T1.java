@@ -3,26 +3,19 @@ import java.util.ArrayList;
 import java.util.List;
 
 // base
-// https://leetcode.com/problems/number-of-good-pairs/
+// https://leetcode.com/problems/find-the-k-th-character-in-string-game-i/
 public class T1 {
-    public List<String> fizzBuzz(int n) {
-        List<String> result = new ArrayList<>();
+    public char kthCharacter(int k) {
+        StringBuilder word = new StringBuilder("a");
 
-        for (int i = 1; i <= n; i++) {
-            boolean divisibleBy3 = (i % 3 == 0);
-            boolean divisibleBy5 = (i % 5 == 0);
-
-            if (divisibleBy3 && divisibleBy5) {
-                result.add("FizzBuzz");
-            } else if (divisibleBy3) {
-                result.add("Fizz");
-            } else if (divisibleBy5) {
-                result.add("Buzz");
-            } else {
-                result.add(String.valueOf(i));
+        while (word.length() < k) {
+            int currentLength = word.length();
+            for (int i = 0; i < currentLength; i++) {
+                char nextChar = (char) (word.charAt(i) + 1);
+                word.append(nextChar);
             }
         }
 
-        return result;
+        return word.charAt(k - 1);
     }
 }

@@ -1,20 +1,19 @@
 package homework.h10;
 
 // advanced
-// https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
+// https://leetcode.com/problems/reverse-string/
 public class T2 {
-    public int numberOfSteps(int num) {
-        int steps = 0;
+    public void reverseString(char[] s) {
+        int left = 0;
+        int right = s.length - 1;
 
-        while (num > 0) {
-            if (num % 2 == 0) {
-                num /= 2;
-            } else {
-                num--;
-            }
-            steps++;
+        while (left < right) {
+            char temp = s[left];
+            s[left] = s[right];
+            s[right] = temp;
+
+            left++;
+            right--;
         }
-
-        return steps;
     }
 }
