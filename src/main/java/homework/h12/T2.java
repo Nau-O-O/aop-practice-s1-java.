@@ -1,7 +1,7 @@
 package homework.h12;
 
 // advanced
-// https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
+// https://leetcode.com/problems/relative-sort-array/
 public class T2 {
     public int numberOfSteps(int num) {
         int steps = 0;

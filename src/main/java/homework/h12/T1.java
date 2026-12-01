@@ -1,28 +1,20 @@
 package homework.h12;
-import java.util.ArrayList;
-import java.util.List;
+import java.util.Arrays;
 
 // base
-// https://leetcode.com/problems/fizz-buzz/
+// https://leetcode.com/problems/height-checker/
 public class T1 {
-    public List<String> fizzBuzz(int n) {
-        List<String> result = new ArrayList<>();
+    public int heightChecker(int[] heights) {
+        int[] expected = heights.clone();
+        Arrays.sort(expected);
 
-        for (int i = 1; i <= n; i++) {
-            boolean divisibleBy3 = (i % 3 == 0);
-            boolean divisibleBy5 = (i % 5 == 0);
-
-            if (divisibleBy3 && divisibleBy5) {
-                result.add("FizzBuzz");
-            } else if (divisibleBy3) {
-                result.add("Fizz");
-            } else if (divisibleBy5) {
-                result.add("Buzz");
-            } else {
-                result.add(String.valueOf(i));
+        int count = 0;
+        for (int i = 0; i < heights.length; i++) {
+            if (heights[i] != expected[i]) {
+                count++;
             }
         }
 
-        return result;
+        return count;
     }
 }

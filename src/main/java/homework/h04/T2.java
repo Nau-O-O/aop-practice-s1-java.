@@ -14,5 +14,6 @@ class Solution {
         }
 
         return num ^ mask;
+        }
     }
 }
