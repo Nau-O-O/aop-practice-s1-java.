@@ -1,28 +1,22 @@
 package homework.h09;
-import java.util.ArrayList;
-import java.util.List;
+import java.util.HashMap;
+import java.util.Map;
 
 // base
-// https://leetcode.com/problems/fizz-buzz/
+// https://leetcode.com/problems/number-of-good-pairs/
 public class T1 {
-    public List<String> fizzBuzz(int n) {
-        List<String> result = new ArrayList<>();
+    public int numIdenticalPairs(int[] nums) {
+        Map<Integer, Integer> countMap = new HashMap<>();
+        int goodPairs = 0;
 
-        for (int i = 1; i <= n; i++) {
-            boolean divisibleBy3 = (i % 3 == 0);
-            boolean divisibleBy5 = (i % 5 == 0);
+        for (int num : nums) {
+            int currentCount = countMap.getOrDefault(num, 0);
 
-            if (divisibleBy3 && divisibleBy5) {
-                result.add("FizzBuzz");
-            } else if (divisibleBy3) {
-                result.add("Fizz");
-            } else if (divisibleBy5) {
-                result.add("Buzz");
-            } else {
-                result.add(String.valueOf(i));
-            }
+            goodPairs += currentCount;
+
+            countMap.put(num, currentCount + 1);
         }
 
-        return result;
+        return goodPairs;
     }
 }

@@ -3,7 +3,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 // base
-// https://leetcode.com/problems/fizz-buzz/
+// https://leetcode.com/problems/number-of-good-pairs/
 public class T1 {
     public List<String> fizzBuzz(int n) {
         List<String> result = new ArrayList<>();

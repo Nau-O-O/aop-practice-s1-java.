@@ -1,20 +1,23 @@
 package homework.h09;
-
+import java.util.ArrayList;
+import java.util.List;
 // advanced
-// https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
+// https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/
 public class T2 {
-    public int numberOfSteps(int num) {
-        int steps = 0;
-
-        while (num > 0) {
-            if (num % 2 == 0) {
-                num /= 2;
-            } else {
-                num--;
+    public List<Boolean> kidsWithCandies(int[] candies, int extraCandies) {
+        int maxCandies = 0;
+        for (int candy : candies) {
+            if (candy > maxCandies) {
+                maxCandies = candy;
             }
-            steps++;
         }
 
-        return steps;
+        List<Boolean> result = new ArrayList<>(candies.length);
+
+        for (int candy : candies) {
+            result.add(candy + extraCandies >= maxCandies);
+        }
+
+        return result;
     }
 }

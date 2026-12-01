@@ -4,7 +4,7 @@ import java.util.List;
 import java.util.Collections;
 
 // advanced
-// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/description/
+// https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
 public class T2 {
     public int countPairs(List<Integer> nums, int target) {
         Collections.sort(nums);
