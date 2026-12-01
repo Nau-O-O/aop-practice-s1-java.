@@ -1,6 +1,4 @@
 package homework.h08;
-import java.util.ArrayList;
-import java.util.List;
 
 // base
 // https://leetcode.com/problems/max-consecutive-ones/
@@ -22,3 +20,4 @@ public class T1 {
 
         return maxStreak;
     }
+}
