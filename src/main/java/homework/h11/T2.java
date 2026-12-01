@@ -1,20 +1,23 @@
 package homework.h11;
 
 // advanced
-// https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/
+// https://leetcode.com/problems/majority-element/
 public class T2 {
-    public int numberOfSteps(int num) {
-        int steps = 0;
+    public int majorityElement(int[] nums) {
+        int candidate = nums[0];
+        int count = 0;
 
-        while (num > 0) {
-            if (num % 2 == 0) {
-                num /= 2;
-            } else {
-                num--;
+        for (int num : nums) {
+            if (count == 0) {
+                candidate = num;
             }
-            steps++;
+            if (num == candidate) {
+                count++;
+            } else {
+                count--;
+            }
         }
 
-        return steps;
+        return candidate;
     }
 }
