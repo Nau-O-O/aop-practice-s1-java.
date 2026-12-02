@@ -1,19 +1,17 @@
 package homework.h11;
-import java.util.ArrayList;
-import java.util.List;
 
 // base
 // https://leetcode.com/problems/missing-number/
 public class T1 {
-    public int missingNumber(int[] nums) {
-        int n = nums.length;
-        int expectedSum = n * (n + 1) / 2;
-        int actualSum = 0;
+  public int missingNumber(int[] nums) {
+    int n = nums.length;
+    int expectedSum = n * (n + 1) / 2;
+    int actualSum = 0;
 
-        for (int num : nums) {
-            actualSum += num;
-        }
-
-        return expectedSum - actualSum;
+    for (int num : nums) {
+      actualSum += num;
     }
+
+    return expectedSum - actualSum;
+  }
 }

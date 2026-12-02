@@ -3,18 +3,30 @@ package homework.h12;
 // advanced
 // https://leetcode.com/problems/relative-sort-array/
 public class T2 {
-    public int numberOfSteps(int num) {
-        int steps = 0;
+  public int[] relativeSortArray(int[] arr1, int[] arr2) {
+    int[] count = new int[1001];
 
-        while (num > 0) {
-            if (num % 2 == 0) {
-                num /= 2;
-            } else {
-                num--;
-            }
-            steps++;
-        }
-
-        return steps;
+    for (int num : arr1) {
+      count[num]++;
     }
+
+    int[] result = new int[arr1.length];
+    int index = 0;
+
+    for (int num : arr2) {
+      while (count[num] > 0) {
+        result[index++] = num;
+        count[num]--;
+      }
+    }
+
+    for (int i = 0; i < count.length; i++) {
+      while (count[i] > 0) {
+        result[index++] = i;
+        count[i]--;
+      }
+    }
+
+    return result;
+  }
 }
