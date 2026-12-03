@@ -20,4 +20,11 @@ class T2Test {
     sol.reverseString(chars);
     assertThat(chars).containsExactly('x');
   }
+
+  @Test
+  void reversesEvenLengthInput() {
+    char[] chars = "Hannah".toCharArray();
+    sol.reverseString(chars);
+    assertThat(chars).containsExactly('h', 'a', 'n', 'n', 'a', 'H');
+  }
 }

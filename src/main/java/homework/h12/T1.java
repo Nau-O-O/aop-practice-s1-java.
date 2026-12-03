@@ -2,7 +2,6 @@ package homework.h12;
 
 import java.util.Arrays;
 
-// base
 // https://leetcode.com/problems/height-checker/
 public class T1 {
   public int heightChecker(int[] heights) {

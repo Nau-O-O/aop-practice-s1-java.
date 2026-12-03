@@ -19,4 +19,10 @@ class T2Test {
   void preservesDuplicatesAndZero() {
     assertThat(sol.relativeSortArray(new int[] {0, 4, 4}, new int[] {4})).containsExactly(4, 4, 0);
   }
+
+  @Test
+  void handlesMaximumValueAndUnlistedDuplicates() {
+    assertThat(sol.relativeSortArray(new int[] {1000, 2, 0, 1000}, new int[] {2}))
+        .containsExactly(2, 0, 1000, 1000);
+  }
 }

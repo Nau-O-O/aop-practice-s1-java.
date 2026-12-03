@@ -16,4 +16,9 @@ class T1Test {
   void substitutesFizzBuzzForFifteen() {
     assertThat(sol.fizzBuzz(15)).hasSize(15).endsWith("FizzBuzz");
   }
+
+  @Test
+  void producesFizzAtThree() {
+    assertThat(sol.fizzBuzz(3)).containsExactly("1", "2", "Fizz");
+  }
 }

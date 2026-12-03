@@ -16,4 +16,9 @@ class T2Test {
   void flipsAllOnesToZero() {
     assertThat(sol.findComplement(7)).isZero();
   }
+
+  @Test
+  void handlesLargestAllowedNumber() {
+    assertThat(sol.findComplement(Integer.MAX_VALUE)).isZero();
+  }
 }

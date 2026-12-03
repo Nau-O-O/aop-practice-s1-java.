@@ -16,4 +16,9 @@ class T1Test {
   void findsMissingUpperEndpoint() {
     assertThat(sol.missingNumber(new int[] {0, 1})).isEqualTo(2);
   }
+
+  @Test
+  void findsMissingZero() {
+    assertThat(sol.missingNumber(new int[] {1})).isZero();
+  }
 }

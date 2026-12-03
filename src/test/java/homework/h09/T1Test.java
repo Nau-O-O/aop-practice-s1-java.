@@ -16,4 +16,9 @@ class T1Test {
   void handlesDistinctValues() {
     assertThat(sol.numIdenticalPairs(new int[] {1, 2, 3})).isZero();
   }
+
+  @Test
+  void countsEveryPairAmongEqualValues() {
+    assertThat(sol.numIdenticalPairs(new int[] {1, 1, 1, 1})).isEqualTo(6);
+  }
 }

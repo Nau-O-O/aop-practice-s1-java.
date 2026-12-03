@@ -1,19 +1,19 @@
 package homework.h08;
 
-import java.util.Collections;
+import java.util.ArrayList;
 import java.util.List;
 
-// advanced
 // https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target/
 public class T2 {
   public int countPairs(List<Integer> nums, int target) {
-    Collections.sort(nums);
+    List<Integer> sorted = new ArrayList<>(nums);
+    sorted.sort(null);
     int count = 0;
     int left = 0;
-    int right = nums.size() - 1;
+    int right = sorted.size() - 1;
 
     while (left < right) {
-      if (nums.get(left) + nums.get(right) < target) {
+      if (sorted.get(left) + sorted.get(right) < target) {
         count += (right - left);
         left++;
       } else {

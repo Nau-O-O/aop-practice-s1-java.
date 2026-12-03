@@ -16,4 +16,9 @@ class T2Test {
   void handlesEvenSingleton() {
     assertThat(sol.countOdds(8, 8)).isZero();
   }
+
+  @Test
+  void countsAtMaximumEndpoint() {
+    assertThat(sol.countOdds(999999999, 1000000000)).isOne();
+  }
 }

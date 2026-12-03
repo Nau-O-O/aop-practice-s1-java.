@@ -16,4 +16,9 @@ class T1Test {
   void dropsTrailingZeros() {
     assertThat(sol.isSameAfterReversals(1800)).isFalse();
   }
+
+  @Test
+  void preservesZero() {
+    assertThat(sol.isSameAfterReversals(0)).isTrue();
+  }
 }

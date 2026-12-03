@@ -1,7 +1,6 @@
 package homework.h05;
 
-// advanced
-// https://leetcode.com/problems/squares-of-a-sorted-array/submissions/
+// https://leetcode.com/problems/squares-of-a-sorted-array/
 public class T2 {
   public int[] sortedSquares(int[] nums) {
     int n = nums.length;

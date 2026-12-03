@@ -16,4 +16,9 @@ class T2Test {
   void usesNoStepsForZero() {
     assertThat(sol.numberOfSteps(0)).isZero();
   }
+
+  @Test
+  void countsStepsForEight() {
+    assertThat(sol.numberOfSteps(8)).isEqualTo(4);
+  }
 }

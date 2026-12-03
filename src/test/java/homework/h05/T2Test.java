@@ -16,4 +16,9 @@ class T2Test {
   void keepsDuplicateSquares() {
     assertThat(sol.sortedSquares(new int[] {-7, -3, 2, 3, 11})).containsExactly(4, 9, 9, 49, 121);
   }
+
+  @Test
+  void squaresLargestMagnitude() {
+    assertThat(sol.sortedSquares(new int[] {-10000})).containsExactly(100000000);
+  }
 }

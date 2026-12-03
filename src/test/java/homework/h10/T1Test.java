@@ -16,4 +16,9 @@ class T1Test {
   void startsWithA() {
     assertThat(sol.kthCharacter(1)).isEqualTo('a');
   }
+
+  @Test
+  void findsTenthCharacter() {
+    assertThat(sol.kthCharacter(10)).isEqualTo('c');
+  }
 }

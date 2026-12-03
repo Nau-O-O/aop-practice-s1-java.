@@ -17,4 +17,10 @@ class T2Test {
   void acceptsTiesForMaximum() {
     assertThat(sol.kidsWithCandies(new int[] {1, 2, 3}, 1)).containsExactly(false, true, true);
   }
+
+  @Test
+  void findsOnlyOneChildAboveTheRest() {
+    assertThat(sol.kidsWithCandies(new int[] {4, 2, 1, 1, 2}, 1))
+        .containsExactly(true, false, false, false, false);
+  }
 }

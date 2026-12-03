@@ -1,6 +1,5 @@
 package homework.h04;
 
-// base
 // https://leetcode.com/problems/hamming-distance/
 public class T1 {
 

@@ -16,4 +16,9 @@ class T1Test {
   void handlesAlreadySortedHeights() {
     assertThat(sol.heightChecker(new int[] {1, 2, 2, 3})).isZero();
   }
+
+  @Test
+  void countsAllPositionsWhenTheyAllChange() {
+    assertThat(sol.heightChecker(new int[] {5, 1, 2, 3, 4})).isEqualTo(5);
+  }
 }

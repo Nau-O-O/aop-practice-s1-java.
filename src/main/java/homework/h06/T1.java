@@ -1,6 +1,5 @@
 package homework.h06;
 
-// base
 // https://leetcode.com/problems/valid-anagram/
 public class T1 {
   public boolean isAnagram(String s, String t) {

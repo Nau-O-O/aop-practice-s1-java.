@@ -16,4 +16,9 @@ class T2Test {
   void keepsZero() {
     assertThat(sol.addDigits(0)).isZero();
   }
+
+  @Test
+  void handlesLargestInt() {
+    assertThat(sol.addDigits(Integer.MAX_VALUE)).isOne();
+  }
 }

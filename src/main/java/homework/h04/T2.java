@@ -1,6 +1,5 @@
 package homework.h04;
 
-// advanced
 // https://leetcode.com/problems/number-complement/
 public class T2 {
 

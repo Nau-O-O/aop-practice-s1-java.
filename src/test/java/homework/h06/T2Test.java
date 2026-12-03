@@ -16,4 +16,9 @@ class T2Test {
   void comparesDigitsAndLetters() {
     assertThat(sol.isPalindrome("0P")).isFalse();
   }
+
+  @Test
+  void ignoresInputWithoutLettersOrDigits() {
+    assertThat(sol.isPalindrome(" ")).isTrue();
+  }
 }

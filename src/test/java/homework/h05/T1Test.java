@@ -16,4 +16,9 @@ class T1Test {
   void handlesEqualValues() {
     assertThat(sol.maxProductDifference(new int[] {4, 4, 4, 4})).isZero();
   }
+
+  @Test
+  void usesRepeatedExtremes() {
+    assertThat(sol.maxProductDifference(new int[] {4, 2, 5, 9, 7, 4, 8})).isEqualTo(64);
+  }
 }

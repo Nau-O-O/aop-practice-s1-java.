@@ -1,7 +1,6 @@
 package homework.h02;
 
-// base
-// https://leetcode.com/problems/a-number-after-a-double-reversal/description/
+// https://leetcode.com/problems/a-number-after-a-double-reversal/
 public class T1 {
   public boolean isSameAfterReversals(int num) {
     int original = num;

@@ -16,4 +16,9 @@ class T1Test {
   void handlesNoOnes() {
     assertThat(sol.findMaxConsecutiveOnes(new int[] {0, 0})).isZero();
   }
+
+  @Test
+  void countsOnlyOneElement() {
+    assertThat(sol.findMaxConsecutiveOnes(new int[] {1})).isOne();
+  }
 }

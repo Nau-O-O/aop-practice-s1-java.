@@ -16,4 +16,9 @@ class T1Test {
   void returnsZeroForEqualNumbers() {
     assertThat(sol.hammingDistance(8, 8)).isZero();
   }
+
+  @Test
+  void comparesEveryAllowedBit() {
+    assertThat(sol.hammingDistance(0, Integer.MAX_VALUE)).isEqualTo(31);
+  }
 }

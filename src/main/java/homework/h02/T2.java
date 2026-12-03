@@ -1,6 +1,5 @@
 package homework.h02;
 
-// advanced
 // https://leetcode.com/problems/add-digits/
 public class T2 {
   public int addDigits(int num) {

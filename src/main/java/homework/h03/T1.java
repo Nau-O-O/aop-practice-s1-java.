@@ -1,6 +1,5 @@
 package homework.h03;
 
-// base
 // https://leetcode.com/problems/average-salary-excluding-the-minimum-and-maximum-salary/
 public class T1 {
   public double average(int[] salary) {

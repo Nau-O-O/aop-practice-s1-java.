@@ -16,4 +16,9 @@ class T2Test {
   void handlesSingleNegativeValue() {
     assertThat(sol.majorityElement(new int[] {-1})).isEqualTo(-1);
   }
+
+  @Test
+  void findsMajorityAfterDifferentFirstValue() {
+    assertThat(sol.majorityElement(new int[] {2, 3, 3})).isEqualTo(3);
+  }
 }

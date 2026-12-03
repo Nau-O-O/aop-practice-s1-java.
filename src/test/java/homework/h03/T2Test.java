@@ -16,4 +16,9 @@ class T2Test {
   void handlesAllNumbersDivisible() {
     assertThat(sol.differenceOfSums(5, 1)).isEqualTo(-15);
   }
+
+  @Test
+  void addsAllValuesWhenNoneAreDivisible() {
+    assertThat(sol.differenceOfSums(5, 6)).isEqualTo(15);
+  }
 }

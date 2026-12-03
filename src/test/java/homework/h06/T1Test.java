@@ -16,4 +16,9 @@ class T1Test {
   void rejectsDifferentLetterCounts() {
     assertThat(sol.isAnagram("aab", "abb")).isFalse();
   }
+
+  @Test
+  void rejectsStringsOfUnequalLength() {
+    assertThat(sol.isAnagram("a", "ab")).isFalse();
+  }
 }

@@ -16,4 +16,9 @@ class T1Test {
   void keepsAnEvenNumber() {
     assertThat(sol.smallestEvenMultiple(6)).isEqualTo(6);
   }
+
+  @Test
+  void doublesLargestAllowedOddNumber() {
+    assertThat(sol.smallestEvenMultiple(149)).isEqualTo(298);
+  }
 }
